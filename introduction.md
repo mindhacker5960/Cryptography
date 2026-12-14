@@ -124,4 +124,4 @@ Abhi koi challenge nahi hai. Main bas check karna chahta hoon ki concepts genuin
 
 Neeche quiz open karo, options choose karo aur submit karo. Submit karne ke baad correct answers aur explanations dikhenge.
 
-[Open the interactive quiz](./intro-quiz.html)
+[Open the interactive quiz](https://mindhacker5960.github.io/Cryptography/intro-quiz/)
