@@ -24,7 +24,8 @@ Simplified form mein, hum do states imagine kar sakte hain:
 In do values ki help se computer information represent kar sakta hai.
 
 Isi system ko Binary Number System kehte hain.
-<img width="2048" height="1340" alt="image" src="https://github.com/user-attachments/assets/f2a4034c-b2dd-4263-9022-af9a31c25030" /><br>
+
+<!-- <img width="2048" height="1340" alt="image" src="https://github.com/user-attachments/assets/f2a4034c-b2dd-4263-9022-af9a31c25030" /><br> -->
 
 ---
 
@@ -100,7 +101,7 @@ Aur 65 ka binary representation:
     65 = 01000001
 
 Yaani:
-<img width="855" height="258" alt="image" src="https://github.com/user-attachments/assets/e4e77e79-e317-4ab0-8261-f23a5c57cecb" /><br>
+<br><img width="855" height="258" alt="image" src="https://github.com/user-attachments/assets/e4e77e79-e317-4ab0-8261-f23a5c57cecb" /><br>
 Iska matlab hai ki computer ek letter ko bhi binary representation mein represent kar sakta hai.
 
 Aur yehi reason hai ki cryptography mein binary bahut important hai.
