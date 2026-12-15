@@ -15,6 +15,8 @@ Ek byte ki value range hoti hai:
 
 Matlab ek byte mein total 256 possible values ho sakti hain.
 
+---
+
 ### 2. Ab Hexadecimal ka connection samjho
 
 Yaad hai humne padha tha:
@@ -37,12 +39,16 @@ Iska matlab:
 
 <img width="883" height="261" alt="image" src="https://github.com/user-attachments/assets/32fce4e2-0766-4200-88c9-ce6a1ef7636a" />
 
+---
+
 ### 3. CTF mein iska use kyun hai?
 CTF challenges mein tumhe aise data mil sakte hain:
 
     48 65 6C 6C 6F
 
 Ye hexadecimal representation mein bytes hain.
+
+---
 
 # Hexadecimal → Binary Conversion
 
@@ -60,6 +66,7 @@ Isliye:
 
 $$3C_{16}=00111100_2$$
 
+---
 
 # Binary → Hexadecimal Conversion
 
