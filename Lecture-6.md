@@ -48,7 +48,7 @@ CTF challenges mein tumhe aise data mil sakte hain:
 
 Ye hexadecimal representation mein bytes hain.
 
----
+
 
 # Hexadecimal → Binary Conversion
 
@@ -66,7 +66,7 @@ Isliye:
 
 $$3C_{16}=00111100_2$$
 
----
+
 
 # Binary → Hexadecimal Conversion
 
