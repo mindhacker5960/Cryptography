@@ -58,7 +58,7 @@ Now when question come fill the bit values acc. to need we just need to fulfill 
     Yhaa pr maine sbse pehle dekhaa ki mujhe konsa no. chahiye thaa 43.
     To yhaa prr 43 ya 43 se chota no. exist krta h ky - haa 32 krta h to humne usme 1 bit daaldiyaa,
     Ab 43 ke liye kitna bachaa 43 - 32 = 11
-    ab next no h 16 , ye 11 se jyada h to isse skip kr denge 0 daal kr fir next 8 . 
+    ab next h 16 , ye 11 se jyada h to isse skip kr denge 0 daal kr fir next 8 . 
     11 se chota h to isme 1 bit bhad denge ab 11 - 8 = 3 bachaa use hum direct 2 and 1 mein bhad denge complete 43.
 
 * **Calculation:** 32 + 8 + 2 + 1 = **43**
