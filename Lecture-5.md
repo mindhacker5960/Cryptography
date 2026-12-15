@@ -50,3 +50,31 @@ Example:
 
 Ye relationship cryptography mein bahut kaam aayega, especially bytes, XOR aur AES samajhne mein.
 
+---
+
+# Hexadecimal → Decimal Conversion
+
+Pehle ek baat samjho: Decimal mein place values 10 ki powers hoti hain.
+
+Example:
+
+$345_{10} = 3 \times 100 + 4 \times 10 + 5 \times 1$
+
+Hexadecimal mein bhi same logic hai, bas place values 16 ki powers hoti hain.
+
+### 1. Hexadecimal ki place values
+
+Right se left dekho:
+
+<img width="925" height="222" alt="image" src="https://github.com/user-attachments/assets/afc2660d-e230-4f53-942e-8b2b78872980" />
+
+### 2. Example: 2A ko Decimal mein convert karo
+
+Sabse pehle digits ki values:
+- 2 = 2
+- A = 10
+  
+Ab place values ke saath arrange karo:
+
+<img width="893" height="530" alt="image" src="https://github.com/user-attachments/assets/6eeae9d2-14d8-4ee3-b88c-75142cdba690" />
+
