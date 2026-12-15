@@ -103,7 +103,7 @@ Answer = `15`.
 
 ### ASCII characters aur Bytes ka connection
 
-1. Pehle ek cheez samjho
+**1. Pehle ek cheez samjho**
 
 Computer internally text ko bhi numbers ke form mein represent karta hai.
 
@@ -125,7 +125,7 @@ Notice karo:
 
 Ye chaar alag representations hain, lekin information same hai.
 
-2. Ab actual hexadecimal data dekho
+**2. Ab actual hexadecimal data dekho**
 
 Suppose kisi CTF challenge mein tumhe ye diya:
 
@@ -135,18 +135,18 @@ Ye hexadecimal bytes hain.
 
 Har two-digit hex value ek byte represent karti hai.
 
-<img width="923" height="510" alt="image" src="https://github.com/user-attachments/assets/a0c32253-237a-4bb0-8898-367906b46ff6" />
+<img width="923" height="510" alt="image" src="https://github.com/user-attachments/assets/a0c32253-237a-4bb0-8898-367906b46ff6" /><br>
 
 
 Abhi tak humne dekha:
 
-41 42 43 (Hex) → ABC (Text)
+48 49 (Hex) → Hi (Text)
 
 Lekin computer internally text ko hexadecimal mein store nahi karta. Computer data ko bits (0 aur 1) ke form mein represent karta hai.
 
 **Example:** Character A
 
-<img width="836" height="524" alt="image" src="https://github.com/user-attachments/assets/59784cfd-ecef-46e5-8b99-6ce44ffe9353" />
+<img width="836" height="524" alt="image" src="https://github.com/user-attachments/assets/59784cfd-ecef-46e5-8b99-6ce44ffe9353" /><br>
 
 Ye chaar alag characters nahi hain. Ye ek hi value ko represent karne ke chaar tareeke hain.
 
