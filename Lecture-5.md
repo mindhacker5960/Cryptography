@@ -28,5 +28,5 @@ Sirf 2 symbols!
 
 Dono same value represent karte hain:
 
-$255_{10} = 11111111_2 = FF_{16}$
+**$255_{10} = 11111111_2 = FF_{16}$**
 
