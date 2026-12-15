@@ -24,13 +24,13 @@ Simplified form mein, hum do states imagine kar sakte hain:
 In do values ki help se computer information represent kar sakta hai.
 
 Isi system ko Binary Number System kehte hain.
-<img width="2048" height="1340" alt="image" src="https://github.com/user-attachments/assets/f2a4034c-b2dd-4263-9022-af9a31c25030" />
+<img width="2048" height="1340" alt="image" src="https://github.com/user-attachments/assets/f2a4034c-b2dd-4263-9022-af9a31c25030" /><br>
 
 ---
 
 ### 2. What is Binary?
 Binary ek number system hai jisme sirf do digits hote hain:
-<img width="853" height="222" alt="image" src="https://github.com/user-attachments/assets/431e9129-9d96-456d-b4fd-e1012756563e" />
+<img width="853" height="222" alt="image" src="https://github.com/user-attachments/assets/431e9129-9d96-456d-b4fd-e1012756563e" /><br>
 
 Binary mein har individual digit ko bit kehte hain.
 
@@ -44,7 +44,7 @@ Examples:
   
 **Important:** 8 bits milkar 1 Byte banate hain.
 
-<img width="843" height="138" alt="image" src="https://github.com/user-attachments/assets/e55d5815-eed0-48bc-838d-1dca3260d0ff" />
+<img width="843" height="138" alt="image" src="https://github.com/user-attachments/assets/e55d5815-eed0-48bc-838d-1dca3260d0ff" /><br>
 
 ---
 
@@ -72,14 +72,14 @@ Binary mein bhi har position ki value hoti hai, bas difference ye hai ki positio
 
 Right se left:
 
-<img width="920" height="509" alt="image" src="https://github.com/user-attachments/assets/2b230f86-5cc1-49e6-89ff-7ec1fda29fa8" />
+<img width="920" height="509" alt="image" src="https://github.com/user-attachments/assets/2b230f86-5cc1-49e6-89ff-7ec1fda29fa8" /><br>
 
 **Worked example**
 Suppose binary number hai:
 
     00000101
 Isko decimal mein convert karte hain.
-<img width="975" height="506" alt="image" src="https://github.com/user-attachments/assets/c9c44cad-2f3d-4a35-908f-49b0e10c6995" />
+<img width="975" height="506" alt="image" src="https://github.com/user-attachments/assets/c9c44cad-2f3d-4a35-908f-49b0e10c6995" /><br>
 
 So:
 
@@ -100,7 +100,7 @@ Aur 65 ka binary representation:
     65 = 01000001
 
 Yaani:
-<img width="855" height="258" alt="image" src="https://github.com/user-attachments/assets/e4e77e79-e317-4ab0-8261-f23a5c57cecb" />
+<img width="855" height="258" alt="image" src="https://github.com/user-attachments/assets/e4e77e79-e317-4ab0-8261-f23a5c57cecb" /><br>
 Iska matlab hai ki computer ek letter ko bhi binary representation mein represent kar sakta hai.
 
 Aur yehi reason hai ki cryptography mein binary bahut important hai.
