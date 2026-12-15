@@ -100,7 +100,3 @@ Humein 42 ko 16 aur 1 ki place values mein represent karna hai.
 
 <img width="924" height="645" alt="image" src="https://github.com/user-attachments/assets/2db812f0-e1de-4ac1-a6dc-5edc57aa8864" /><br>
 <img width="954" height="522" alt="image" src="https://github.com/user-attachments/assets/7fd25f7f-47dd-4850-a7a0-8082889b8949" />
-
-Aur 10 ko hexadecimal mein A likhte hain.
-
-Isliye answer 2A hai.
