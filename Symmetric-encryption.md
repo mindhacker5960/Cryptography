@@ -36,3 +36,5 @@ Ek interesting mathematical technique hai jisme:
 Ye cryptography ki ek bahut important mathematical achievement hai.
 
 
+[Open the interactive quiz](https://mindhacker5960.github.io/Cryptography/Encoding-vs-Encryption-quiz/)
+
