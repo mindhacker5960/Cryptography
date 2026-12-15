@@ -58,4 +58,4 @@ Cryptography challenges mein ek important skill hai: identify karna ki given dat
 
 
 
-[Open the interactive quiz](https://mindhacker5960.github.io/Cryptography/Encoding-vs-Encryption-quiz/)
+[Open the interactive quiz](https://mindhacker5960.github.io/Cryptography/Encoding-Vs-Encryption-quiz/)
