@@ -24,7 +24,7 @@ Ismein hum decimal number ko repeatedly 2 se divide karte hain aur remainders no
 
 Hume convert karna hai:
 
-    13_{10} = ?_2
+    13<sub>10</sub> = ?<sub>2</sub>
 
 Ab ek important observation:
 
