@@ -80,7 +80,7 @@ Ab place values ke saath arrange karo:
 
 # Decimal → Hexadecimal Conversion
 
-smein hum decimal number ko hexadecimal mein convert karna seekhenge.
+Ismein hum decimal number ko hexadecimal mein convert karna seekhenge.
 
 Binary mein place values:
 
