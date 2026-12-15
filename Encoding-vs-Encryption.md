@@ -57,3 +57,5 @@ Ho sakta hai ye sirf encoded data ho.
 Cryptography challenges mein ek important skill hai: identify karna ki given data actually encrypted hai ya sirf encoded.
 
 
+
+[Open the interactive quiz](https://mindhacker5960.github.io/Cryptography/Encoding-vs-Encryption-quiz/)
