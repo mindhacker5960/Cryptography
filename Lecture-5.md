@@ -78,3 +78,22 @@ Ab place values ke saath arrange karo:
 
 <img width="893" height="530" alt="image" src="https://github.com/user-attachments/assets/6eeae9d2-14d8-4ee3-b88c-75142cdba690" />
 
+# Decimal → Hexadecimal Conversion
+
+smein hum decimal number ko hexadecimal mein convert karna seekhenge.
+
+Binary mein place values:
+
+    128, 64, 32, 16, 8, 4, 2, 1
+
+Hexadecimal mein bhi same approach use kar sakte hain, bas place values hongi:
+
+    4096, 256, 16, 1
+
+Kyunki hexadecimal base 16 hai.
+
+### Decimal → Hexadecimal
+
+Ek example lete hain: \(42_{10}\)
+
+Humein 42 ko 16 aur 1 ki place values mein represent karna hai.
