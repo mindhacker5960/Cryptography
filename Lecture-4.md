@@ -44,7 +44,7 @@ So our answer is correct.
 Ye verification technique bahut useful hai. CTF mein calculations karte waqt apne answers verify karna achhi habit hai.
 
 
-### Now Easy conversion way - That I also prefer to do easy and fast
+### 4. Now Easy conversion way - That I also prefer to do easy and fast
 Remember the Table : 128 , 64, 32, 16, 8 , 4, 2 , 1
 
 Now when question come fill the bit values acc. to need we just need to fulfill the number need to complete.
