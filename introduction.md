@@ -120,8 +120,4 @@ Note: This HELLO → KHOOR example is a simple educational illustration. It is n
 
 ### Let's check your understanding
 
-Abhi koi challenge nahi hai. Main bas check karna chahta hoon ki concepts genuinely clear hue hain ya nahi.
-
-Neeche quiz open karo, options choose karo aur submit karo. Submit karne ke baad correct answers aur explanations dikhenge.
-
 [Open the interactive quiz](https://mindhacker5960.github.io/Cryptography/intro-quiz/)
