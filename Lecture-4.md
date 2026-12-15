@@ -68,7 +68,7 @@ Now when question come fill the bit values acc. to need we just need to fulfill 
 ### 5. Your independent turn
   Ab tum khud ye solve karo :
 
-  Convert decimal 25 into binary.
+      Convert decimal 25 into binary.
 
 
 
