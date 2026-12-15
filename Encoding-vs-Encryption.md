@@ -27,7 +27,9 @@ Encoding ek process hai jisme information ko ek particular format se doosre form
 Iska main purpose information ko secret banana nahi hota.
 
 Example:
+
 <img width="540" height="258" alt="image" src="https://github.com/user-attachments/assets/a48c9b38-aebd-41e2-807a-d61517c527fa" />
+
 Koi bhi person Base64 decoding karke original message recover kar sakta hai.
 
 Iske liye secret key ki zarurat nahi hoti.
@@ -36,8 +38,11 @@ Iske liye secret key ki zarurat nahi hoti.
 
 ### 3. Encoding vs Encryption
 Ab dono ko compare karo:
+
 <img width="745" height="223" alt="image" src="https://github.com/user-attachments/assets/fb6bece3-6a21-4552-806a-291ba378e646" />
+
 Ek simple comparison:
+
 <img width="831" height="542" alt="image" src="https://github.com/user-attachments/assets/190320f9-656e-4a40-8d8f-4a685cbedd2f" />
 
 ### 4. Real CTF connection
