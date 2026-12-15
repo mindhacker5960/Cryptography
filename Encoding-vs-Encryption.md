@@ -5,13 +5,13 @@ CTF Cryptography mein beginners aksar in dono ko confuse kar dete hain.
 ### 1. First, imagine this situation
 Suppose tumhare paas ek message hai:
 
-HELLO
+    HELLO
 
 Tum ise kisi doosre format mein convert karna chahte ho.
 
 For example:
 
-HELLO → SEVMTE8=
+    HELLO → SEVMTE8=
 
 Ab question: Kya tumne message encrypt kar diya?
 
