@@ -28,9 +28,8 @@ Iska main purpose information ko secret banana nahi hota.
 
 Example:
 
-<img width="540" height="258" alt="image" src="https://github.com/user-attachments/assets/a48c9b38-aebd-41e2-807a-d61517c527fa" />
+<img width="540" height="258" alt="image" src="https://github.com/user-attachments/assets/a48c9b38-aebd-41e2-807a-d61517c527fa" /><br>
 
-<br>
 Koi bhi person Base64 decoding karke original message recover kar sakta hai.
 
 Iske liye secret key ki zarurat nahi hoti.
