@@ -30,6 +30,7 @@ Example:
 
 <img width="540" height="258" alt="image" src="https://github.com/user-attachments/assets/a48c9b38-aebd-41e2-807a-d61517c527fa" />
 
+
 Koi bhi person Base64 decoding karke original message recover kar sakta hai.
 
 Iske liye secret key ki zarurat nahi hoti.
