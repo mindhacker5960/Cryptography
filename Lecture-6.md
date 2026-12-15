@@ -6,10 +6,10 @@ Pichhle lessons mein humne padha tha:
 - 8 bits = 1 byte
   
 Ab ise visualize karo:
-<img width="877" height="181" alt="image" src="https://github.com/user-attachments/assets/6d008103-d46f-47a1-b9a5-1e9fb29642be" />
+<br><img width="877" height="181" alt="image" src="https://github.com/user-attachments/assets/6d008103-d46f-47a1-b9a5-1e9fb29642be" /><br>
 
 Ek byte ki value range hoti hai:
-<img width="275" height="145" alt="image" src="https://github.com/user-attachments/assets/6c78dc6f-6545-4a29-9e3e-ef25a46f9036" />
+<br><img width="275" height="145" alt="image" src="https://github.com/user-attachments/assets/6c78dc6f-6545-4a29-9e3e-ef25a46f9036" />
 
 Matlab ek byte mein total 256 possible values ho sakti hain.
 
@@ -32,6 +32,7 @@ Toh:
 Aur dono ki decimal value 255 hai.
 
 Iska matlab:
+
 <img width="883" height="261" alt="image" src="https://github.com/user-attachments/assets/32fce4e2-0766-4200-88c9-ce6a1ef7636a" />
 
 ### 3. CTF mein iska use kyun hai?
