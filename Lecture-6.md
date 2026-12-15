@@ -29,7 +29,7 @@ Example:
 
 Toh:
 
-  `$11111111_2 = FF_{16}$`
+  $11111111_2 = FF_{16}$
     
 Aur dono ki decimal value 255 hai.
 
