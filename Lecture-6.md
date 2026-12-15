@@ -97,3 +97,111 @@ Left group mein zero add karenge:
       1     5
 
 Answer = `15`.
+
+
+# Hexadecimal → Readable Text (ASCII)
+
+### ASCII characters aur Bytes ka connection
+
+1. Pehle ek cheez samjho
+
+Computer internally text ko bhi numbers ke form mein represent karta hai.
+
+Example: Letter A ko computer ek number assign karta hai.
+
+ASCII naam ke character encoding standard mein:
+
+<img width="823" height="270" alt="image" src="https://github.com/user-attachments/assets/9ae57e43-c852-42ad-a3df-1d45c874ea9e" />
+
+Notice karo:
+
+    Character:        A
+                      ↓
+    Decimal:         65
+                      ↓
+    Hexadecimal:     41
+                      ↓
+    Binary:       01000001
+
+Ye chaar alag representations hain, lekin information same hai.
+
+2. Ab actual hexadecimal data dekho
+
+Suppose kisi CTF challenge mein tumhe ye diya:
+
+    48 69
+
+Ye hexadecimal bytes hain.
+
+Har two-digit hex value ek byte represent karti hai.
+
+<img width="923" height="510" alt="image" src="https://github.com/user-attachments/assets/a0c32253-237a-4bb0-8898-367906b46ff6" />
+
+
+Abhi tak humne dekha:
+
+41 42 43 (Hex) → ABC (Text)
+
+Lekin computer internally text ko hexadecimal mein store nahi karta. Computer data ko bits (0 aur 1) ke form mein represent karta hai.
+
+**Example:** Character A
+
+<img width="836" height="524" alt="image" src="https://github.com/user-attachments/assets/59784cfd-ecef-46e5-8b99-6ce44ffe9353" />
+
+Ye chaar alag characters nahi hain. Ye ek hi value ko represent karne ke chaar tareeke hain.
+
+
+### UTF-8
+
+**1. ASCII ki limitation kya thi?**
+
+ASCII mein basic English characters represent hote hain:
+- A, B, C
+- a, b, c
+- 0–9
+- Basic symbols jaise !, @, #
+
+Lekin ASCII mein Hindi ka नमस्ते, Chinese characters ya emojis represent karne ke liye sufficient characters nahi hain.
+
+Toh is problem ka solution hai **Unicode**.
+
+---
+
+**2. Unicode kya hai?**
+
+Unicode ek universal character standard hai.
+
+Iska purpose hai duniya ki different languages aur symbols ko unique code dena.
+
+Examples:
+
+<img width="502" height="224" alt="image" src="https://github.com/user-attachments/assets/23a8772f-5046-4cae-8f61-a8f7a970b28b" />
+
+U+ ke baad hexadecimal number hota hai jo character ko identify karta hai.
+
+---
+
+**3. UTF-8 kya hai?**
+
+Unicode batata hai character ka code point kya hai.
+
+UTF-8 batata hai us character ko bytes mein kaise represent karna hai.
+
+UTF-8 mein ek character ko **1 se 4 bytes** lag sakte hain.
+
+<img width="885" height="319" alt="image" src="https://github.com/user-attachments/assets/3f807818-e2b1-430d-b4c0-3e5b786774d5" />
+
+---
+
+**4. ASCII aur UTF-8 ka connection**
+
+UTF-8 backward-compatible hai ASCII ke saath.
+
+Matlab ASCII ka A UTF-8 mein bhi same bytes use karta hai:
+
+      A
+      ↓
+      Hex:    41
+      Binary: 01000001
+      Bytes:  1
+
