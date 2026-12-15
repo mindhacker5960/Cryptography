@@ -94,6 +94,6 @@ Kyunki hexadecimal base 16 hai.
 
 ### Decimal → Hexadecimal
 
-Ek example lete hain: \(42_{10}\)
+Ek example lete hain: $42_{10}$
 
 Humein 42 ko 16 aur 1 ki place values mein represent karna hai.
