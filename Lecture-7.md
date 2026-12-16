@@ -155,8 +155,7 @@ Matlab XOR mein grouping badal sakte ho, result nahi badlega.
 ### 1. Sabse pehle 3 terms samjho
 
 Maan lo tum kisi message ko secret rakhna chahte ho.
-**
-Plaintext**: Original readable message.
+**Plaintext** : Original readable message.
 
 Example:
 
@@ -168,7 +167,7 @@ Example:
 
     K
 
-**Ciphertext**: Encryption ke baad milne wala result.
+**Ciphertext** : Encryption ke baad milne wala result.
 
 ### 2. XOR encryption kaise hoti hai?
 
@@ -209,7 +208,7 @@ Woh same key se dobara XOR karega:
     Plaintext  = 01000001
 
 
-`01000001 = ASCII A.
+01000001 = ASCII A.
 
 Original message wapas mil gaya!
 
@@ -220,3 +219,24 @@ Kyunki humne pehle seekha tha:
     A XOR B XOR B = A
 
 Same key dobara apply karne par original plaintext recover ho jata hai.
+
+
+# Multi-byte XOR Encryption
+
+### 1. Ab tak humne kya kiya tha?
+
+Ek character encrypt kiya tha:
+
+    Plaintext = A
+    Key       = K
+
+Dono ke ASCII hexadecimal values:
+
+    A = 41
+    K = 4B
+
+XOR:
+
+    41 XOR 4B = 0A
+
+Ab isi process ko multiple characters par apply karenge.
