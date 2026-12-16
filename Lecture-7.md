@@ -66,7 +66,7 @@ Ab tak XOR ki 3 important properties :
 
 ### 1. XOR with 0
 
-$A \oplus 0 = A$
+$$A \oplus 0 = A$$
 
 Matlab kisi bhi binary value ka XOR **0000** se karoge, toh wahi original value milegi.
 
