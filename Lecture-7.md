@@ -79,9 +79,7 @@ Example:
 
 ### 2. XOR with itself
 
-\[
-A \oplus A = 0
-\]
+$$A \oplus A = 0$$
 
 Matlab kisi value ka XOR usi value ke saath karoge, toh result zero aayega.
 
@@ -94,9 +92,7 @@ Example:
 
 ### 3. Commutative property
 
-\[
-A \oplus B = B \oplus A
-\]
+$$A \oplus B = B \oplus A$$
 
 Matlab XOR mein values ka order change karne se answer nahi badalta.
 
